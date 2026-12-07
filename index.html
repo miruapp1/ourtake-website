@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Miru | Your Watchlist, Ranked</title>
+  <meta name="description" content="Track, rank and discover movies and TV shows with friends on OurTake.">
+  <title>OurTake | Great Stories. Different Takes.</title>
   <style>
     body {
       margin: 0;
@@ -24,28 +25,64 @@
       color: #748D79;
       margin-bottom: 20px;
     }
-    p { line-height: 1.7; }
+    p {
+      line-height: 1.7;
+    }
+    .social {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 15px;
+      text-decoration: none;
+    }
     footer {
       padding: 30px;
       font-size: 14px;
+      line-height: 2;
     }
     a {
       color: #607B66;
       margin: 0 10px;
     }
+    @media (max-width: 480px) {
+      main {
+        padding: 75px 24px;
+      }
+      h1 {
+        font-size: 54px;
+      }
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>miru</h1>
-    <h2>Your watchlist, ranked.</h2>
+    <h1>OurTake</h1>
+
+    <h2>Great stories. Different takes.</h2>
+
     <p>
       Track the movies and TV shows you watch,
       rank your favorites, and discover what
       your friends are watching.
     </p>
+
     <p>Coming soon to the App Store.</p>
+
+    <a class="social"
+       href="https://www.instagram.com/joinourtake/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <svg width="20" height="20" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor"
+           stroke-width="1.7" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      @JoinOurTake
+    </a>
   </main>
+
   <footer>
     <a href="/privacy.html">Privacy Policy</a>
     &nbsp;·&nbsp;
