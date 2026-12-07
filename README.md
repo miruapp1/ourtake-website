@@ -1,2 +1,2 @@
-# ourtake-website
-Official website for OurTake
+# miru-website
+Miru App Website
